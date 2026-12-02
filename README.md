@@ -26,4 +26,4 @@ El CSV es mi historial personal de escucha (fecha y hora de cada reproducción).
 
 ## Uso de IA
 
-El código y la redacción se hicieron con Claude (Anthropic); la declaración completa está en el documento de la entrega.
+El código se hizo con Claude (Anthropic).
